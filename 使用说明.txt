@@ -1,0 +1,24 @@
+Voxel Project VR 简体中文汉化补丁（无损外挂式）
+================================================
+
+一、安装与使用
+1. 双击运行本文件夹内的“安装汉化.bat”。
+2. 之后直接从 Steam 正常启动游戏即可，汉化会随游戏自动加载，无需额外启动任何程序。
+3. 本补丁不修改任何原游戏文件；如需还原英文原版，双击“卸载汉化.bat”即可彻底清理。
+
+二、目录结构说明
+- 安装汉化.bat / 卸载汉化.bat ：一键安装与卸载脚本
+- Patch\ ：完整汉化补丁包（BepInEx 5.4.23.6 + 汉化插件 + 中文词典）
+- Source\ ：汉化插件 C# 源码与编译脚本（VoxelProjectChinesePlugin.cs / build.ps1）
+
+三、如何修改翻译或补充漏翻词条
+1. 词典位置（安装后）：游戏根目录\BepInEx\plugins\VoxelProjectChinese\translations.json
+   （用记事本或 VS Code 以 UTF-8 编码打开即可直接修改，保存后重启游戏生效）
+2. 游戏运行时如果遇到未翻译的新英文文本，插件会自动记录到：
+   游戏根目录\BepInEx\plugins\VoxelProjectChinese\untranslated.txt
+   你可以把里面的英文补充到 translations.json 的 "exact" 中，或直接发给我帮你补全。
+
+四、字体与配置文件
+首次启动游戏后，会自动生成配置文件：
+游戏根目录\BepInEx\config\com.voxelproject.chineseloc.cfg
+可在其中开关汉化、关闭漏翻记录，或修改优先使用的 Windows 系统中文字体（默认 Microsoft YaHei）。
